@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Speech Translator</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+
+</head>
+
+<body>
+<div class="container">
+
+<h1>Speech Transcription & Translation</h1>
+
+<h2>Upload Audio / Video</h2>
+<input type="file" id="fileInput">
+<button onclick="uploadFile()">Transcribe</button>
+
+<h2>Live Speech</h2>
+<button onclick="startSpeech()">Start Speaking</button>
+
+<h2>Transcript</h2>
+<textarea id="transcript" rows="6"></textarea>
+
+<h2>Translate</h2>
+<select id="language">
+<option value="en">English</option>
+<option value="ta">Tamil</option>
+<option value="hi">Hindi</option>
+<option value="fr">French</option>
+<option value="es">Spanish</option>
+</select>
+
+<button onclick="translateText()">Translate</button>
+
+<h2>Translated Text</h2>
+<textarea id="translated" rows="6"></textarea>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
